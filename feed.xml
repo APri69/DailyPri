@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+  <channel>
+    <title>DailyPri</title>
+    <link>https://apri69.github.io/DailyPri/</link>
+    <description>Tägliches Morgen-Briefing zu Euro-Anleihen, EZB und Makro – nur öffentliche Quellen.</description>
+    <language>de</language>
+    <itunes:author>André Prietzel</itunes:author>
+    <itunes:image href="https://apri69.github.io/DailyPri/cover.png"/>
+    <itunes:category text="Business"/>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:block>Yes</itunes:block>
+    <item>
+      <title>DailyPri – 04.12.2026</title>
+      <enclosure url="https://apri69.github.io/DailyPri/2026-12-04.mp3" length="3677184" type="audio/mpeg"/>
+      <guid isPermaLink="false">dailypri-2026-12-04</guid>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>DailyPri – 03.12.2026</title>
+      <enclosure url="https://apri69.github.io/DailyPri/2026-12-03.mp3" length="3445200" type="audio/mpeg"/>
+      <guid isPermaLink="false">dailypri-2026-12-03</guid>
+      <pubDate>Thu, 03 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>DailyPri – 02.12.2026</title>
+      <enclosure url="https://apri69.github.io/DailyPri/2026-12-02.mp3" length="3234096" type="audio/mpeg"/>
+      <guid isPermaLink="false">dailypri-2026-12-02</guid>
+      <pubDate>Wed, 02 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>DailyPri – 01.12.2026</title>
+      <enclosure url="https://apri69.github.io/DailyPri/2026-12-01.mp3" length="3323520" type="audio/mpeg"/>
+      <guid isPermaLink="false">dailypri-2026-12-01</guid>
+      <pubDate>Tue, 01 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>DailyPri – 30.11.2026</title>
+      <enclosure url="https://apri69.github.io/DailyPri/2026-11-30.mp3" length="3631248" type="audio/mpeg"/>
+      <guid isPermaLink="false">dailypri-2026-11-30</guid>
+      <pubDate>Mon, 30 Nov 2026 06:00:00 +0100</pubDate>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
